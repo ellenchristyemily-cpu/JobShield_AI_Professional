@@ -348,7 +348,10 @@ else:
                 try:
                     ml_result, probability = predict_job(job_text.strip())
                     score, risk, reasons = detect_scam(job_text.strip())
-                    duplicate = check_duplicate_job(job_text.strip())
+                    duplicate = check_duplicate_job(
+    job_text.strip(),
+    username=user_email
+)
                     if not duplicate:
                         save_history(user_email, job_text.strip(), ml_result, probability, score, risk)
                     st.session_state.analysis_result = {

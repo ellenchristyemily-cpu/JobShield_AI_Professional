@@ -51,3 +51,5 @@ app_before_dashboard_redesign.py
 # Git configuration backups
 .gitignore.backup
 .gitignore_before_github_backup
+
+app_before_duplicate_fix.py
